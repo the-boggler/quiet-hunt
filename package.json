@@ -1,0 +1,18 @@
+{
+  "name": "quiet-hunt",
+  "productName": "Quiet Hunt",
+  "version": "0.1.0",
+  "private": true,
+  "description": "An opt-in, locally checkpointed Mersenne experiment.",
+  "main": "src/main.cjs",
+  "scripts": {
+    "start": "electron .",
+    "test": "node --test",
+    "package:mac": "electron-packager . 'Quiet Hunt' --platform=darwin --arch=arm64 --out=release --overwrite --app-bundle-id=com.playfulmachine.quiethunt --ignore='^/(release|test|[.]git)($|/)'"
+  },
+  "license": "UNLICENSED",
+  "devDependencies": {
+    "@electron/packager": "20.3.1",
+    "electron": "45.6.1"
+  }
+}

@@ -1,0 +1,23 @@
+<!doctype html><html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Quiet Hunt</title><link rel="stylesheet" href="./style.css"><script defer src="./renderer.js"></script></head>
+<body><main>
+<header><div class="mark" aria-hidden="true">✺</div><div><p class="eyebrow">PRIME HUNT / DESKTOP LAB</p><h1>Quiet Hunt</h1></div></header>
+<p class="intro">One candidate, a little idle time. Your Mac does the math when you’re away, then gets out of your way.</p>
+<section class="panel" aria-labelledby="pick-title"><div class="section-id">01 / CHOOSE</div><h2 id="pick-title">Pick an exponent</h2>
+<p>For a prime exponent <var>p</var>, the candidate is <strong>2<sup>p</sup> − 1</strong>. A good guess isn’t necessarily prime.</p>
+<div class="choices"><label for="range">Random candidate size</label><select id="range"><option value="short">Smaller experiment (3k–12k)</option><option value="long">Longer experiment (15k–60k)</option></select><button id="pick" type="button">Pick me a candidate</button></div>
+<form id="choose"><label for="exponent">Prime exponent, 2–150,000</label><input id="exponent" required inputmode="numeric" autocomplete="off" maxlength="6" pattern="[0-9]{1,6}" placeholder="e.g. 127"><button type="submit">Set candidate</button></form>
+<p class="note">Picking stages a guess. Nothing runs until you enable it.</p></section>
+<section class="panel tracker" aria-labelledby="tracker-title"><div class="section-id">02 / WATCH</div><h2 id="tracker-title">Your desk, not a data center</h2>
+<div class="job"><strong id="candidate">No candidate set</strong><output id="tag">Ready</output></div>
+<label class="sr" for="progress">Lucas–Lehmer proof progress</label><progress id="progress" value="0" max="1"></progress>
+<div class="details"><span id="counts">0 steps</span><span id="time">0s compute</span></div>
+<p id="explanation" role="status">Choose a candidate to get started.</p>
+<button id="enable" class="primary" type="button" disabled>Enable Quiet Hunt</button>
+<p class="note">Plugged in · Five minutes idle or screen locked · One worker at about 10% of one CPU core. It never keeps your Mac awake.</p>
+</section>
+<p id="problem" role="alert"></p>
+<footer><span>Local only. No account, uploads, or hidden startup.</span><button id="gimps" class="link" type="button">Join the official GIMPS search ↗</button></footer>
+</main></body></html>
